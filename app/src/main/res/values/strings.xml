@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">MotoDash</string>
+    <string name="notification_listener_label">MotoDash Media Control</string>
+    <string name="overlay_channel_name">MotoDash Floating Bar</string>
+    <string name="overlay_channel_description">Shows quick return to MotoDash, live speed, and media controls over navigation apps.</string>
+    <string name="overlay_notification_title">MotoDash Ride Bar Active</string>
+    <string name="overlay_notification_text">Tap to return to the cockpit dashboard.</string>
+</resources>
