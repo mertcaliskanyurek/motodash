@@ -6,7 +6,16 @@ Designed to stay out of the way on handlebar mounts: oversized touch targets (64
 
 ## Screenshots
 
-_Screenshots coming soon._
+<img width="1080" height="2424" alt="Screenshot_20261229_205433" src="https://github.com/user-attachments/assets/2eafcd58-228f-402d-a33c-6c058c3b8479" />
+
+<img width="2424" height="1080" alt="Screenshot_20261229_205841" src="https://github.com/user-attachments/assets/5027e8ed-d460-4f58-9053-f3a065383971" />
+
+<img width="2424" height="1080" alt="Screenshot_20261229_205703" src="https://github.com/user-attachments/assets/b80a9516-a7b6-40cb-95f6-9846c931dd07" />
+
+<img width="2424" height="1080" alt="Screenshot_20261229_205640" src="https://github.com/user-attachments/assets/cb9e0e7d-8bd4-444b-b00a-34e479e88f25" />
+
+
+
 
 ## Download
 
