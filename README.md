@@ -19,7 +19,7 @@ Designed to stay out of the way on handlebar mounts: oversized touch targets (64
 
 ## Download
 
-_Pre-built release APKs will be posted on the GitHub Releases page. Until then, you can build from source below._
+Download the latest signed APK from [GitHub Releases](https://github.com/mertcaliskanyurek/motodash/releases/latest) (requires Android 8.0 / API 26 or newer).
 
 ## Features
 
